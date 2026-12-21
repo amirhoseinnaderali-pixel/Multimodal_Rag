@@ -1,4 +1,4 @@
-# 📚 PDF Image RAG - Intelligent Document Q&A System
+# Multimodal retrieval and question answering over PDFs
 
 An advanced Retrieval-Augmented Generation (RAG) system that processes PDF documents with both text and images, enabling intelligent question-answering using local LLMs via Ollama.
 
@@ -36,8 +36,8 @@ ollama pull devstral-small-2:24b-cloud
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/yourusername/pdf-image-rag.git
-cd pdf-image-rag
+git clone https://github.com/amirhoseinnaderali-pixel/Multimodal_Rag.git
+cd Multimodal_Rag
 ```
 
 2. Install dependencies:
