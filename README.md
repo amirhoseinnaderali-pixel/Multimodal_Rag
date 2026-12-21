@@ -56,13 +56,13 @@ ollama serve
 Run the script with a PDF file:
 
 ```bash
-python pdf_rag.py path/to/your/document.pdf
+python rag.py path/to/your/document.pdf
 ```
 
 Or run without arguments and provide the path when prompted:
 
 ```bash
-python pdf_rag.py
+python rag.py
 ```
 
 ### Interactive Q&A
@@ -91,7 +91,7 @@ OLLAMA_BASE_URL = "http://localhost:11434"    # Ollama server URL
 
 ```
 pdf-image-rag/
-├── pdf_rag.py              # Main application script
+├── rag.py              # Main application script
 ├── requirements.txt        # Python dependencies
 ├── README.md              # Project documentation
 └── output_reports/        # Generated reports (auto-created)
